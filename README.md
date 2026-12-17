@@ -1,6 +1,8 @@
 # M. Said Zengin
 
-Software engineer interested in algorithms, cybersecurity, data science, and NLP.
+Software engineer at Sensor Tower working on big data and AI.\
+Interested in algorithms, cybersecurity, data science, and NLP.\
+Work account: @saidzengin-st
 
 [msaidzengin.com](https://msaidzengin.com) · [LinkedIn](https://www.linkedin.com/in/msaidzengin)
 
